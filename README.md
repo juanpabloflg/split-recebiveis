@@ -46,8 +46,23 @@ O menu do sistema oferece 12 funcionalidades:
 
 ## Como Executar
 
-Pré-requisitos: JDK 25 e Maven instalados. Na pasta do projeto (onde está o `pom.xml`):
+Pré-requisitos: Git, JDK 25 e Apache Maven instalados.
 
+**Clonar o repositório**
+
+Abra o terminal e execute:
+
+```bash
+git clone https://github.com/juanpabloflg/split-recebiveis.git
+```
+
+ Entrar na pasta do projeto
+
+```bash
+cd split-recebiveis
+```
+
+Na pasta do projeto (onde está o `pom.xml`):
 ```
 mvn compile
 java -cp target/classes br.com.splitrecebiveis.App
